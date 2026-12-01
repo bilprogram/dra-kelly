@@ -584,3 +584,15 @@
 .casos-cabeca h2 .h-light { font-weight: 300 }
 .casos-intro { margin: 6px 0 0; max-width: 40rem; line-height: 1.75; color: var(--text-muted) }
 .casos-secao .wrap { max-width: none; padding: 0 }
+
+/* Link para a página da especialidade (SEO + navegação) */
+.casos-saiba {
+  display: inline-block;
+  margin-top: 6px;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: clamp(0.72rem, 3.2cqi, 0.8125rem);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
