@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pediatrakellybarbi.com.br/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <image:image><image:loc>https://pediatrakellybarbi.com.br/assets/hero-dra-kelly-barbi-1920.webp</image:loc></image:image>
     <image:image><image:loc>https://pediatrakellybarbi.com.br/assets/pediatra-em-mococa-dra-kelly-barbi.webp</image:loc></image:image>
     <image:image><image:loc>https://pediatrakellybarbi.com.br/assets/kb-sobre-principal-1066.webp</image:loc></image:image>
@@ -13,5 +13,17 @@
     <image:image><image:loc>https://pediatrakellybarbi.com.br/assets/kb-servico-consultorio-800.webp</image:loc></image:image>
     <image:image><image:loc>https://pediatrakellybarbi.com.br/assets/desenvolvimento-infantil-pediatra-mococa.webp</image:loc></image:image>
     <image:image><image:loc>https://pediatrakellybarbi.com.br/assets/consultorio-pediatrico-jardim-santa-maria-mococa.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://pediatrakellybarbi.com.br/alergia-infantil-mococa</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://pediatrakellybarbi.com.br/tea-tdah-pediatra-mococa</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://pediatrakellybarbi.com.br/puericultura-mococa</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>
